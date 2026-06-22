@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>All Beauty</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet"/>
+</head>
+<body><!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <nav class="navbar">
+
+      <!-- همبرگر (موبایل) -->
+      <button class="hamburger" id="hamburger" aria-label="منو">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- منو -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#features">خدمات ما</a></li>
+        <li><a href="#about">درباره ما</a></li>
+        <li><a href="#reviews">نظرات</a></li>
+        <li><a href="#contact">تماس</a></li>
+      </ul>
+
+      <!-- لوگو — سمت راست -->
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">All Beauty</span>
+      </div></nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+
+    <!-- ستون چپ: تصویر قوسی -->
+    <div class="hero-image-col">
+      <div class="arch-wrapper">
+        <div class="arch">
+          <img src="./images/download (67).jpg" alt="تصویر زیبایی" class="arch-img"/>
+        </div>
+        <!-- دایره‌های تزئینی پایین -->
+        <div class="avatar-row">
+          <div class="avatar-circle"></div>
+          <div class="avatar-circle"></div>
+          <div class="avatar-circle"></div>
+          <div class="avatar-circle"></div>
+        </div>
+      </div><!-- ستاره تزئینی -->
+      <span class="star-deco">✦</span>
+      <!-- دایره بیضی تزئینی -->
+      <div class="oval-deco"></div>
+    </div>
+
+    <!-- ستون راست: متن -->
+    <div class="hero-text-col">
+      <h1 class="hero-title animate-up">
+        All Beauty — جایی که<br/>زیبایی واقعی شما آغاز می‌شود
+      </h1>
+      <p class="hero-sub animate-up delay-1">
+        بهترین محصولات آرایشی و بهداشتی را با اطمینان کامل انتخاب و خریداری کنید.
+      </p>
+<a href="register.php" class="btn-primary">ثبت‌نام و خرید</a>
+    </div>
+
+  </section>
+
+ <!-- ===== TREATMENTS ===== -->
+<section class="treatments" id="features">
+  <h2 class="treatments-title">خدمات ما</h2>
+
+  <!-- تب‌ها -->
+  <div class="tabs-wrapper">
+    <div class="tabs">
+      <button class="tab active" data-tab="face">صورت</button>
+      <button class="tab" data-tab="body">بدن</button>
+      <button class="tab" data-tab="hair">مو و ناخن</button>
+      <button class="tab" data-tab="skin">پوست</button>
+    </div>
+  </div>
+
+  <!-- کارت‌ها -->
+  <div class="treatment-grid" id="treatmentGrid">
+    <!-- صورت -->
+    <div class="t-card" data-cat="face">
+      <div class="t-card-img" style="background-image:url('images/dermal.jpg')"></div>
+      <div class="t-card-label">فیلر درمال</div>
+    </div>
+    <div class="t-card" data-cat="face">
+      <div class="t-card-img" style="background-image:url('images/laser.jpg')"></div>
+      <div class="t-card-label">لیزر پوست</div>
+    </div>
+    <div class="t-card" data-cat="face">
+      <div class="t-card-img" style="background-image:url('images/peels.jpg')"></div>
+      <div class="t-card-label">پیلینگ شیمیایی</div>
+    </div>
+    <div class="t-card" data-cat="face">
+      <div class="t-card-img" style="background-image:url('images/hydra.jpg')"></div>
+      <div class="t-card-label">هیدرافیشیال</div>
+    </div>
+    <!-- بدن -->
+    <div class="t-card hidden" data-cat="body">
+      <div class="t-card-img" style="background-image:url('images/body1.jpg')"></div>
+      <div class="t-card-label">ماساژ درمانی</div>
+    </div>
+    <div class="t-card hidden" data-cat="body">
+      <div class="t-card-img" style="background-image:url('images/body2.jpg')"></div>
+      <div class="t-card-label">کاهش چربی</div>
+    </div>
+    <div class="t-card hidden" data-cat="body">
+      <div class="t-card-img" style="background-image:url('images/body3.jpg')"></div>
+      <div class="t-card-label">لیفت بدن</div>
+    </div>
+    <div class="t-card hidden" data-cat="body">
+      <div class="t-card-img" style="background-image:url('images/body4.jpg')"></div>
+      <div class="t-card-label">رادیوفرکانسی</div>
+    </div>
+    <!-- مو -->
+    <div class="t-card hidden" data-cat="hair">
+      <div class="t-card-img" style="background-image:url('images/hair1.jpg')"></div>
+      <div class="t-card-label">کراتین مو</div>
+    </div>
+    <div class="t-card hidden" data-cat="hair">
+      <div class="t-card-img" style="background-image:url('images/hair2.jpg')"></div>
+      <div class="t-card-label">رنگ مو</div>
+    </div>
+    <div class="t-card hidden" data-cat="hair">
+      <div class="t-card-img" style="background-image:url('images/nail1.jpg')"></div>
+      <div class="t-card-label">مانیکور</div>
+    </div>
+    <div class="t-card hidden" data-cat="hair">
+      <div class="t-card-img" style="background-image:url('images/nail2.jpg')"></div>
+      <div class="t-card-label">ناخن ژل</div>
+    </div>
+    <!-- پوست -->
+    <div class="t-card hidden" data-cat="skin">
+      <div class="t-card-img" style="background-image:url('images/skin1.jpg')"></div>
+      <div class="t-card-label">مراقبت از پوست</div>
+    </div>
+    <div class="t-card hidden" data-cat="skin">
+      <div class="t-card-img" style="background-image:url('images/skin2.jpg')"></div>
+      <div class="t-card-label">فتوتراپی</div>
+    </div>
+    <div class="t-card hidden" data-cat="skin">
+      <div class="t-card-img" style="background-image:url('images/skin3.jpg')"></div>
+      <div class="t-card-label">میکرونیدلینگ</div>
+    </div>
+    <div class="t-card hidden" data-cat="skin">
+      <div class="t-card-img" style="background-image:url('images/skin4.jpg')"></div>
+      <div class="t-card-label">اوزون‌تراپی</div>
+    </div>
+  <div style="text-align:center;margin-top:2.5rem">
+  <a href="shop.html" class="btn-primary">رزرو نوبت</a>
+</div>
+
+</section>
+
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="about-inner">
+
+    <!-- ستون چپ: تصویر -->
+    <div class="about-img-wrap">
+      <div class="about-arch">
+        <img src="images/about.jpg" alt="درباره ما" class="about-photo">
+      </div>
+      <!-- دایره شمارنده -->
+      <div class="about-badge">
+        <span class="badge-num" data-target="1256">0</span>
+        <span class="badge-label">مشتری راضی</span>
+      </div>
+      <!-- المان تزئینی -->
+      <div class="about-orbit"></div>
+      <span class="about-star">✦</span>
+    </div>
+
+    <!-- ستون راست: متن -->
+    <div class="about-text">
+      <h2 class="about-title">درباره ما</h2>
+      <p>All Beauty یک مجموعه آرایشی و بهداشتی حرفه‌ای است که با هدف ارائه بهترین محصولات و خدمات زیبایی تأسیس شده است. ما باور داریم هر کسی لایق بهترین مراقبت از خودش است.</p>
+      <p>تیم متخصص ما با سال‌ها تجربه در حوزه زیبایی، آماده است تا با مشاوره و خدمات شخصی‌سازی‌شده، بهترین تجربه را برای شما رقم بزنند.</p>
+    </div></div>
+</section>
+<!-- ===== REVIEWS ===== -->
+<section class="reviews" id="reviews">
+  <div class="reviews-inner">
+
+    <!-- ستون چپ -->
+    <div class="reviews-head">
+      <div class="reviews-title-wrap">
+        <h2 class="reviews-title">نظرات</h2>
+        <span class="reviews-star-deco">✦<small>✦</small></span>
+      </div>
+      <p class="reviews-sub">نظرات مشتریان مجموعه ما</p>
+      <div class="reviews-nav">
+        <button class="rev-btn" id="revPrev">&#8592;</button>
+        <button class="rev-btn" id="revNext">&#8594;</button>
+      </div>
+    </div>
+
+    <!-- ستون راست: کارت‌ها -->
+    <div class="reviews-track-wrap">
+      <div class="reviews-track" id="reviewsTrack"><div class="rev-card">
+          <img src="images/user1.jpg" alt="سارا احمدی" class="rev-avatar">
+          <h3 class="rev-name">سارا احمدی</h3>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">«خدمات فوق‌العاده‌ای دریافت کردم! پرسنل مؤدب، محیط تمیز و نتیجه کاملاً حرفه‌ای بود. حتماً دوباره میام!»</p>
+        </div>
+
+        <div class="rev-card">
+          <img src="images/user2.jpg" alt="نیلوفر رضایی" class="rev-avatar">
+          <h3 class="rev-name">نیلوفر رضایی</h3>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">«محیط بسیار آرام‌بخش و تیم متخصص. از ابرو و رنگ موم کاملاً راضی بودم. به همه توصیه می‌کنم.»</p>
+        </div>
+
+        <div class="rev-card">
+          <img src="images/user3.jpg" alt="مریم کریمی" class="rev-avatar">
+          <h3 class="rev-name">مریم کریمی</h3>
+          <div class="rev-stars">★★★★☆</div>
+          <p class="rev-text">«کاتینگ موهام دقیقاً همون چیزی شد که می‌خواستم. برخورد گرم و دلسوزانه داشتن. ممنونم!»</p>
+        </div>
+
+        <div class="rev-card">
+          <img src="images/user4.jpg" alt="فاطمه موسوی" class="rev-avatar">
+          <h3 class="rev-name">فاطمه موسوی</h3>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">«خدمات پوست پاکسازی عالی بود. پوستم چقدر لطیف شد! قیمت‌ها هم منصفانه‌ست.»</p>
+        </div>
+
+        <div class="rev-card">
+          <img src="images/user5.jpg" alt="زهرا حسینی" class="rev-avatar">
+          <h3 class="rev-name">زهرا حسینی</h3>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">«بهترین مجموعه آرایشی که تا حالا رفتم. همه چیز بی‌نقص بود، از رزرو تا اجرا.»</p>
+        </div>
+
+      </div>
+    </div></div>
+</section>
+<!-- ===== تماس با ما ===== -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+
+    <!-- ستون چپ -->
+    <div class="contact-info">
+      <h2 class="contact-title">تماس با ما</h2>
+
+      <h3 class="contact-label">ساعات کاری</h3>
+      <p>شنبه تا چهارشنبه: ۸ صبح تا ۵ عصر</p>
+      <p>پنج‌شنبه: ۸ صبح تا ۱۱ صبح</p>
+      <p>جمعه: تعطیل</p>
+
+      <h3 class="contact-label">راه‌های ارتباطی</h3>
+      <p>تلفن: ۰۲۱-۱۲۳۴۵۶۷۸</p>
+      <p>ایمیل: contact@allbeauty.ir</p>
+
+      <h3 class="contact-label">آدرس</h3>
+      <p>تهران، خیابان ولیعصر،<br>پلاک ۱۲، واحد ۳</p>
+
+      <div class="contact-socials">
+        <a href="#" aria-label="اینستاگرام">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="#" aria-label="تلگرام">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
+        </a>
+        <a href="#" aria-label="واتساپ">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8A8.5 8.5 0 0 1 12 20.5a8.38 8.38 0 0 1-3.8-.9L3 21l1.4-4.7A8.5 8.5 0 1 1 21 11.5z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- ستون راست: فرم -->
+    <div class="contact-form-wrap">
+      <div class="contact-form-header">
+        <div class="cf-logo">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2a1a2e" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 2v20M2 12h20"/></svg>
+          <span>All Beauty</span>
+        </div>
+        <span class="cf-star">✦<small>✦</small></span>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <input type="tel"   name="phone"   placeholder="شماره تلفن" required>
+        <input type="email" name="email"   placeholder="ایمیل"       required>
+        <textarea name="message" placeholder="پیام شما" rows="5" required></textarea>
+        <button type="submit">ارسال پیام</button>
+      </form>
+      <p class="cf-success" id="cfSuccess">پیام شما با موفقیت ارسال شد ✓</p>
+    </div>
+
+  </div>
+</section>
+
+
+ 
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© ۱۴۰۵ All Beauty — تمامی حقوق محفوظ است.</p>
+  </footer><script src="main.js"></script>
+</body>
+</html>
