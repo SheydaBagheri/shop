@@ -1,8 +1,8 @@
 <?php
 define('DB_HOST', 'localhost');
-define('DB_USER', 'lwjgfpvn_allbeauty_db');
-define('DB_PASS', 'AllBeauty2026Secure');
-define('DB_NAME', 'lwjgfpvn_allbeauty_db');
+define('DB_USER', 'root');
+define('DB_PASS', '');
+define('DB_NAME', 'cart1');
 
 try {
     $pdo = new PDO(

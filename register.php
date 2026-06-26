@@ -111,8 +111,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       <input type="text"     name="first_name" placeholder="نام"          required>
       <input type="text"     name="last_name"  placeholder="نام خانوادگی" required>
       <input type="tel"      name="phone"      placeholder="شماره موبایل" required>
-      <input type="password" name="password"   placeholder="رمز عبور"     required>
-      <input type="password" name="confirm"    placeholder="تکرار رمز عبور" required>
+      <input type="text" name="password"   placeholder="رمز عبور"     required>
+      <input type="text" name="confirm"    placeholder="تکرار رمز عبور" required>
       <button type="submit">ثبت‌نام</button>
     </form>
 

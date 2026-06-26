@@ -60,7 +60,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     <form class="auth-form" method="POST">
       <input type="tel"      name="phone"    placeholder="شماره موبایل" required>
-      <input type="password" name="password" placeholder="رمز عبور"     required>
+      <input type="text" name="password" placeholder="رمز عبور"     required>
       <button type="submit">ورود</button>
     </form>
 
